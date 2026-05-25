@@ -1,0 +1,9 @@
+ID, X, Y, Z
+target_1, 639, 479
+target_2, 497, 378
+target_3, 792,  384
+target_4, 792, 578
+target_5, 498,572
+target_275, 500, 156
+target_312, 125,579
+target_367, 1247, 588
